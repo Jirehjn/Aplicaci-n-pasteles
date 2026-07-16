@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio</title>
+  <link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+  <header class="franja">
+    <div class="izquierda">
+      <img class="logo" src="file:///C:/Users/jireh/Downloads/c5c3e14cdd0455a41d8911a29802b301-removebg-preview.png" alt="Logo de la empresa">
+      <a class="link" href="https://www.google.com/maps/search/panyoli/@25.6619184,-100.3543211,12z?entry=ttu&g_ep=EgoyMDI2MDcwOC4wIKXMDSoASAFQAw%3D%3D">Tiendas cercanas</a>
+    </div>
+
+    <div class="centro">
+      <img class="icono" src="https://cdn-icons-png.flaticon.com/512/51/51658.png" alt="Buscar">
+    <form action="/buscar-productos" method="get" target="_blank">
+      <input type="search" name="producto" placeholder="Buscar producto...">
+      <button type="submit">Buscar</button>
+    </form>
+    </div>
+
+    <div class="derecha">
+      <img class="icono" src="file:///C:/Users/jireh/Downloads/image-removebg-preview.png" alt="Perfil">
+      <img class="icono" src="file:///C:/Users/jireh/Downloads/986-9868123_png-file-icono-carrito-de-compras-removebg-preview.png" alt="Carrito">
+    </div>
+  </header>
+
+  <section class="galeria">
+    <div class="contenedor-imagen">
+      <img id="imagen" src="file:///C:/Users/jireh/Downloads/Post%20de%20Instagram%20promocional%20de%20d%C3%ADa%20de%20San%20Valent%C3%ADn%20para%20pasteler%C3%ADa%20rojo%20y%20crema.png" alt="Imagen de promoción">
+    </div>
+
+    <div class="botones">
+      <button id="anterior" type="button">Anterior</button>
+      <button id="siguiente" type="button">Siguiente</button>
+    </div>
+  </section>
+
+  <script>
+    const imagenes = [
+      "file:///C:/Users/jireh/Downloads/Post%20de%20Instagram%20promocional%20de%20d%C3%ADa%20de%20San%20Valent%C3%ADn%20para%20pasteler%C3%ADa%20rojo%20y%20crema.png",
+      "file:///C:/Users/jireh/Downloads/Post%20de%20Instagram%20de%20venta%20de%20pasteles%20de%20San%20Valent%C3%ADn%20moderno%20en%20color%20rojo%20y%20blanco.png",
+      "file:///C:/Users/jireh/Downloads/Post%20de%20Instagram%20promocional%20de%20d%C3%ADa%20de%20San%20Valent%C3%ADn%20para%20pasteler%C3%ADa%20din%C3%A1mico%20rosa%20rojo%20y%20crema.png"
+    ];
+
+    let indice = 0;
+    const imagen = document.getElementById("imagen");
+
+    function mostrarImagen() {
+      imagen.src = imagenes[indice];
+    }
+
+    document.getElementById("siguiente").addEventListener("click", () => {
+      indice = (indice + 1) % imagenes.length;
+      mostrarImagen();
+    });
+
+    document.getElementById("anterior").addEventListener("click", () => {
+      indice = (indice - 1 + imagenes.length) % imagenes.length;
+      mostrarImagen();
+    });
+
+    mostrarImagen();
+  </script>
+</body>
+
+  <div class="galeria">
+    <div class="contenedor-imagen">
+      <img src="https://i.blogs.es/4d76ad/pastel-tres-leches/840_560.jpg" alt="pastel-tres-leches">
+      <div class="texto-superpuesto">Tes Leches</div>
+    </div>
+    <div class="contenedor-imagen">
+      <img src="https://s10.s3c.es/imag/_v0/2121x1157/d/a/0/pastel-chocolate.jpg" alt="pastel-de-chocolate">
+      <div class="texto-superpuesto">Pastel de Chocolate</div>
+    </div>
+    <div class="contenedor-imagen">
+      <img src="https://www.angechefs.com/wp-content/uploads/2020/07/Tarta-de-Frutas-1-angechefs.com_-1.jpg" alt="pastel-frutal">
+      <div class="texto-superpuesto">Pastel Frutal</div>
+    </div>
+  </div>
+
+  <footer class="pie">
+    <div class="pie-pagina">
+      <p>&copy; 2026 Mi Pasteleria.Todos los derechos reservados.</p>
+      <ul class="footer-links">
+        <li><a href="#">Política de Privacidad</a></li>
+        <li><a href="#">Términos de Servicio</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</html>
