@@ -1,0 +1,31 @@
+.fondo{ background-color: #b5d2ff; min-height:100vh; }
+
+/* Centro: tarjeta de inicio de sesión */
+.encuesta{
+  max-width: 480px;
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.encuesta img.logo-centrado{ width:120px; height:120px; object-fit:cover; border-radius:12px; margin-bottom:12px }
+
+h1{ font-family: 'Playwrite ID', cursive; font-size:1.6rem; color:#222; margin-bottom:6px }
+h2{ font-size:0.95rem; color:#555; margin-bottom:18px }
+
+form#loginForm{ display:flex; flex-direction:column; gap:12px; align-items:stretch }
+
+.form-group{ display:flex; flex-direction:column; align-items:flex-start; gap:6px }
+.form-group label{ font-size:0.9rem; color:#333; margin-left:4px }
+.form-group input{ width:100%; padding:10px 12px; border:1px solid #ddd; border-radius:8px; font-size:0.95rem }
+.form-group input:focus{ outline:none; border-color:#4f95ba; box-shadow:0 4px 10px rgba(79,149,186,0.12) }
+
+.btn-primary{ background: linear-gradient(90deg,#4f95ba,#3b7fa8); color:#fff; border:none; padding:10px 14px; border-radius:10px; cursor:pointer; font-weight:600 }
+.btn-primary:hover{ transform:translateY(-1px); box-shadow:0 8px 18px rgba(63,123,156,0.18) }
+
+.small-note{ font-size:0.85rem; color:#777; margin-top:8px }
+
+@media (max-width:520px){ .encuesta{ margin:28px 12px; padding:20px } .encuesta img.logo-centrado{ width:96px;height:96px } }
