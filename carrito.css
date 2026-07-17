@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+}
+    
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px 12px;
+    background: #fffaf5;
+    color: #4b2e2b;
+}
+
+.contenedor {
+    max-width: 1100px;
+    width: calc(100% - 20px);
+    margin: 0 auto;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    padding: 24px;
+}
+    
+h1 {
+    margin-top: 0;
+    color: #8b3e2f;
+}
+    
+.btn-volver {
+    display: inline-block;
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: #8b3e2f;
+    font-weight: bold;
+}
+
+#carritoProductos {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+    
+.item-carrito {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px;
+    border: 1px solid #f1d9c7;
+    border-radius: 12px;
+    background: #fffdfb;
+}
+   
+.item-carrito img {
+    width: 140px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+    .item-carrito h3 {
+      margin: 0 0 6px 0;
+      color: #6b2f24;
+    }
+    
+    .btn-eliminar {
+      background: #c95d5d;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+    .btn-carrito-final {
+      margin-top: 12px;
+      padding: 10px 16px;
+      background: #8b3e2f;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: not-allowed;
+    }
+    .total {
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #8b3e2f;
+      font-weight: bold;
+    }
+
+    .franja {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  margin: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background: #f8e3c4;
+  border-bottom: 1px solid #f0c283;
+  z-index: 1000;
+}
+
+.izquierda {
+  gap: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.centro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  gap: 10px;
+}
+
+.derecha {
+  gap: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+}
+
+.icono {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.link {
+  text-decoration: none;
+  color: #cf6e6c;
+  font-weight: 600;
+}

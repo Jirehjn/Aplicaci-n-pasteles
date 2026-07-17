@@ -70,6 +70,11 @@ body {
   font-weight: 600;
 }
 
+.texto-link {
+  color: white;
+  text-decoration: none;
+}
+
 .contenedor-imagen {
   width: min(80vw, 420px);
   display: flex;
@@ -142,6 +147,7 @@ body {
   background-color: rgba(0, 0, 0, 0.5);
   padding: 10px 20px;
   border-radius: 5px;
+  color:#fffbfb
 }
 
 .pie {
